@@ -8,4 +8,9 @@ def soma2(){
    print(soma) 
 }
 
+def soma3(){
+   soma = 2 + 3
+   print(soma) 
+}
+
 
