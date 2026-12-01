@@ -13,4 +13,10 @@ def soma3(){
    print(soma) 
 }
 
+def soma4(){
+   soma = 2 + 3
+   print(soma) 
+}
+
+
 
